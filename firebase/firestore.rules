@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /movement_alerts/{alertId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll([
+        'species',
+        'village',
+        'note',
+        'reporters',
+        'createdAtMillis',
+        'expiresAtMillis'
+      ]);
+      allow update, delete: if false;
+    }
+  }
+}

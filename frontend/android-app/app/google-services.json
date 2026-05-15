@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577392272439",
+    "project_id": "karunada-vanya-349f3",
+    "storage_bucket": "karunada-vanya-349f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577392272439:android:c313afb31eea2326554bb2",
+        "android_client_info": {
+          "package_name": "com.karunada.vanya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATujPZiAc-8gUCHVE2AIcZWoawUg0liS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
